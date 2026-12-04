@@ -12,7 +12,7 @@ RESULT: Large reports (up to 20,000 words per skill run) - sections sized natura
 
 HERMES: Output limits vary by model/provider. Keep each individual generation under
 ~2,000 words and assemble progressively — that stays safe everywhere.
-For reports >18,000 words: use the continuation protocol (reference/continuation.md)
+For reports >18,000 words: use the continuation protocol (references/continuation.md)
 
 GENERATION WORKFLOW:
 1. Generate Executive Summary → Write to file

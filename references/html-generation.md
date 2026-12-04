@@ -104,7 +104,7 @@ a clean text layer.
 
 **Option B: WeasyPrint Direct**
 
-1. Create print-optimized HTML following `./reference/weasyprint_guidelines.md`
+1. Create print-optimized HTML following `./references/weasyprint_guidelines.md`
 2. Critical CSS:
    - `page-break-inside: avoid` on tables, boxes
    - `page-break-after: avoid` on headings

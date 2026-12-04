@@ -96,7 +96,7 @@ Delivery is in-chat (summary + path) plus `MEDIA:` attachment on messaging gatew
 (Discord/Telegram receive the report as a native file upload).
 
 Reports >18K words continue via `delegate_task` batches or a fresh Hermes session
-with a `continuation_state.json` handoff (see `reference/continuation.md`).
+with a `continuation_state.json` handoff (see `references/continuation.md`).
 
 ## Quality Standards
 
@@ -122,7 +122,7 @@ with a `continuation_state.json` handoff (see `reference/continuation.md`).
 ```
 deep-research/
 ├── SKILL.md                          # Skill entry point (lean)
-├── reference/
+├── references/
 │   ├── methodology.md                # 8-phase pipeline details + search ladder
 │   ├── report-assembly.md            # Progressive generation + output/sync contract
 │   ├── quality-gates.md              # Validation standards

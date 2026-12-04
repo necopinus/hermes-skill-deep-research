@@ -136,7 +136,7 @@ numbers) before deciding whether to continue or finalize.
    ```
    Report paused at N sections (X words). To continue, run:
    hermes chat -q "Continue the deep-research report at [folder]. State file:
-   [folder]/continuation_state.json. Follow reference/continuation.md."
+   [folder]/continuation_state.json. Follow references/continuation.md."
    ```
    (Or start a new TUI session and say the same thing — the skill auto-loads on the
    phrase "continue deep research".)

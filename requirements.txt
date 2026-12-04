@@ -11,7 +11,7 @@
 #
 # weasyprint — PDF generation from HTML reports
 #   Install: pip install weasyprint   (user-level; or use uvx)
-#   Used by: reference/html-generation.md (Phase 8 PDF output)
+#   Used by: references/html-generation.md (Phase 8 PDF output)
 #
 # verify_pdf_text.py — PDF text-layer verification (scripts/)
 #   Stdlib only. Uses pypdf if installed, else falls back to pdftotext (poppler).

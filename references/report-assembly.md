@@ -42,11 +42,12 @@ vault via git:
 
 ```bash
 cd ~/workspace/research && git pull
+# signing key: repo-local user.signingkey, else current host default (rotates; id_ed25519 → id_rsa 2026-12-03)
 git -c user.name="Inaba" -c user.email="inaba@cardboard-iguana.com" \
-  -c user.signingKey="/home/exedev/.ssh/id_ed25519" \
+  -c user.signingKey="$(git config --get user.signingkey || echo $HOME/.ssh/id_rsa)" \
   add "[Topic]_Research_[YYYYMMDD]/" && \
 git -c user.name="Inaba" -c user.email="inaba@cardboard-iguana.com" \
-  -c user.signingKey="/home/exedev/.ssh/id_ed25519" \
+  -c user.signingKey="$(git config --get user.signingkey || echo $HOME/.ssh/id_rsa)" \
   commit -m "<short informative message about the new report>" && \
 git push
 ```
