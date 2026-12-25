@@ -183,6 +183,18 @@ weasel attribution, synonym cycling, dramatic fragments, fake-profound kickers, 
 summary-recap endings. Cut them on sight. Keep all technical content, numbers, and
 citations intact — the pass edits prose, never evidence.
 
+The pass also enforces two readability standards beyond the pattern list:
+
+- **Complete sentences (SOUL.md rule):** no sentence fragments, verbless sentences,
+  or one-line paragraphs. "Dramatic fragments" above covers the performative case;
+  this rule covers the rest.
+- **Plain-English spirit:** apply the spirit of the `simple-english` skill
+  (`skill_view(name='simple-english')`) — plain words, active voice, one topic per
+  paragraph, technical terms defined at first use. Do NOT apply its strict
+  sentence-length caps or controlled vocabulary blindly: research reports are
+  technical, so keep necessary jargon, calibrated hedging, and longer sentences
+  where precision requires them.
+
 ---
 
 ## Source Attribution Standards

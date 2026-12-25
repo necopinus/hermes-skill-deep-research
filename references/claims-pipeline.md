@@ -119,6 +119,12 @@ delta; continue. **There is no escape valve from the write-claim / check-claim
 loop.** Quoted spans in prose must be verbatim from a cited claim's
 `evidence_quote` (no unattributed scare-quotes).
 
+**Prose standard in the brief:** the parent includes the writing standards in every
+drafting brief — `no-ai-slop` rules, complete sentences (no fragments, verbless
+sentences, or one-line paragraphs), and the plain-English spirit with the
+technical-topic caveat (see quality-gates.md, "AI-Slop Pass"). Subagents do not
+load the parent's skills automatically; the brief must carry the standard.
+
 ## Round 5 — Report red team (subagents)
 
 Critics as before (structure, argument, prose quality) **plus a correctness

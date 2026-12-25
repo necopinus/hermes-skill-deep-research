@@ -330,7 +330,12 @@ then `git push`. (The `ob sync` flow is deprecated — git is the sync mechanism
 - Slop-free prose: all report prose follows the `no-ai-slop` skill's editing rules
   (load it with `skill_view(name='no-ai-slop')`). Drafting subagents write to its
   standard, and Phase 7/8 includes a final editing pass against its `eval.md`
-  checks (see references/quality-gates.md, "AI-Slop Pass").
+  checks (see references/quality-gates.md, "AI-Slop Pass"). Write complete sentences:
+  no sentence fragments, verbless sentences, or one-line paragraphs (SOUL.md rule).
+  Apply the spirit of the `simple-english` skill — plain words, active voice, terms
+  defined at first use — without its strict sentence-length caps: reports are
+  technical, so keep necessary jargon, calibrated hedging, and longer sentences where
+  precision requires them (see quality-gates.md, "AI-Slop Pass").
 
 ---
 
