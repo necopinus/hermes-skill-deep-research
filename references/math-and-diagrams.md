@@ -24,7 +24,7 @@ choices**, not plain prose, ASCII art, or screenshots.
   no equation numbering, no exotic packages (`mathtools`, `tikz`, etc.).
 - Put block math on its own lines with blank lines around the `$$` fences; inline
   `$...$` must not span a line break — Obsidian will not pair the delimiters.
-- **Dollar-sign collision:** a `$` amount in prose ("raised $5 million") makes Obsidian
+- **Dollar-sign collision:** a `$` amount in prose ("raised \$5 million") makes Obsidian
   pair two dollar signs across the paragraph into bogus math. Write currency as
   "USD 5 million" or escape it (`\$`) anywhere math is also used. Sweep the finished
   draft for stray `$` pairs before lint.
